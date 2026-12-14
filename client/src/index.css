@@ -1,0 +1,31 @@
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+/* Відступи та рамки враховуються в заданій ширині елементів. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* Кореневий контейнер займає щонайменше висоту вікна. */
+#root {
+  min-height: 100vh;
+}
+
+/* Елементи форм використовують шрифт сторінки. */
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
