@@ -61,3 +61,43 @@ npm run build
 ```powershell
 npm run preview
 ```
+
+## Локальний запуск backend
+
+Із кореневої папки репозиторію:
+
+```powershell
+cd server
+npm install
+npm run dev
+```
+
+Сервер запускається за адресою http://localhost:4000.
+У режимі розробки він автоматично перезапускається після змін коду.
+Для зупинки натисни Ctrl+C.
+
+### Збірка та запуск
+
+Зупини сервер розробки. Виконай із папки server:
+
+```powershell
+npm run build
+npm start
+```
+
+Команда build перевіряє типи та компілює TypeScript у папку dist.
+Команда start запускає зібраний JavaScript.
+
+### Перевірка роботи сервера
+
+Поки сервер працює, виконай в іншому терміналі:
+
+```powershell
+curl.exe -i http://localhost:4000/api/health
+```
+
+Очікувана відповідь: HTTP 200 OK та JSON:
+
+```json
+{"status":"ok"}
+```
